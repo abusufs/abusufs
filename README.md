@@ -1,29 +1,42 @@
-## Hey there 👋
+# Hi, I'm Abu 👋
 
-<!--
-Hope you are well out there!
+**BSc Computer Science & Information Systems student at the University of Cape Town**, graduating **March 2027**.
+Based in Cape Town, South Africa 🇿🇦
 
-- 🔭 I’m currently working on giving my best in my final year of my Bachelors degree in Computer Science and Information Systems. In the near future, if I do not study further(honours) I would like to work as soon as possible as I always need to be busy with something.
-- 💬 My interests/hobbies:
-      - I love indulging in deep talks, always love tought provoking conversations
-- 📫 How to reach me: 
-      - email address: abubrandt@gmail.com
-      - cell: 0768700498
-      - whatsapp: 0768700498
-- ⚡ Fun fact about myself:
-      - I do boxing as a sport
-      - Played rugby
-- Coding languages I've worked with:
+## 🔎 Open to work
 
-- Java Programming language
-- SQL database
-- Python Programming language
-- HTML 
-- Socket, client and server based coding
+I'm looking for **internships, graduate programmes and entry-level roles** in:
 
--Projects I have done:
-  
--Umbrashop- this was a project meant to address a socio-economic issue within South Africa. I created this website then to solve the socio-economic problem of local artisans not being able to promote their products to sell. Also, many middlemen that sell their products take a huge percentage of their products. It also promotes local South African culture and creates more oppotunities for upcoming local artisans.
+- Software engineering (backend, full-stack, general development)
+- Information systems (business/systems analysis, data and reporting, ERP)
 
+Available immediately, and open to **on-site, hybrid or remote** work.
 
--->
+📧 **danielsabusufyaan@gmail.com**  
+
+## 🛠️ Skills
+
+**Languages:** Python, Java, JavaScript, JSON, Haskell, SQL,
+**Frameworks & libraries:** PySide6, PyVista, Spring Boot.
+**Tools:** Git, GitHub, GitLab, Tableau, VS Code / IntelliJ
+**Information systems:** SAP ERP, BPMN process modelling (ARIS), business analysis, stakeholder analysis, IT project management
+**Core CS:** algorithms and data structures, operating systems, computer networking, functional programming
+
+## 🚀 Featured project
+
+### [EarthSketch](https://github.com/abusufs/EarthSketch-project)
+A 3D terrain visualization and soil-editing tool built for a client as a UCT capstone group project (team of 3).
+
+- **Stack:** Python, PySide6, PyVista
+- **Features:** loading and saving terrain and soil data, 3D rendering with orbit/zoom camera, paint brushes for editing soil type and depth, undo/redo
+- **My contribution:** [e.g. heightfield loading, rendering and camera, user guide documentation, save/load format]
+
+## 📚 Currently
+
+- Finished my final semester at UCT
+- Building a backend/API portfolio project [Java / Spring Boot]
+- Preparing for graduate programme applications
+
+## 📫 Let's connect
+
+I'm always happy to chat about opportunities. Feel free to email me or message me on LinkedIn.
